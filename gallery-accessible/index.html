@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Photo Gallery</title>
+    <link rel="stylesheet" href="gallery.css">
+	<script src = "gallery.js"></script>
+</head>
+<body onload="initGallery()">
+	
+	<div id = "image">
+		Hover over an image below to display here.
+	</div>
+	
+	<img class = "preview" alt = "Black dog wearing an orange bandana" src = "https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon.jpg" onmouseover = "upDate(this)" onmouseout = "unDo()">
+	
+	<img class = "preview" alt = "A boy in a green shirt hugs a black dog" src = "https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon2.JPG" onmouseover = "upDate(this)" onmouseout = "unDo()">
+	
+	<img class = "preview" src = "https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon3.jpg" alt = "Brown puppy sitting on a wooden floor" onmouseover = "upDate(this)" onmouseout = "unDo()">
+<img class="preview" src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=800" alt="Golden retriever outdoors">
+<img class="preview" src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=800" alt="Beagle looking at the camera with mouth open">
+<img class="preview" src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=800" alt="French bulldog in a yellow shirt against a blue background">
+
+</body>
+</html>
